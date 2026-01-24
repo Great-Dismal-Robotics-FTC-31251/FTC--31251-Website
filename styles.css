@@ -1,6 +1,6 @@
 /* Black background for the entire site */
 body {
-  background-color: #fff;
+  background-color: #000000;
 }
 
 /* Make the navbar black by overriding Bootstrap's bg-body-tertiary */
